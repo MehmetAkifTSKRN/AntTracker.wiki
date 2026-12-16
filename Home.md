@@ -4,7 +4,7 @@ This fork adds a **web-configurable ESP32 version** of [ZS6BUJ's AntTracker](htt
 
 ## What it adds
 1. **Web interface** at **http://10.0.0.2** on the open WiFi **AAT-Tracker**. Every setting can be changed without reflashing. → [Web Interface](Web-Interface), [Settings Reference](Settings-Reference)
-2. **ELRS Backpack support for Betaflight, iNav and ArduPilot at the same time**: ESPNOW and WiFi, with CRSF and MAVLink detected automatically. → [ELRS Backpack Setup](ELRS-Backpack-Setup)
+2. **ELRS Backpack support for Betaflight, iNav and ArduPilot at the same time**: ESPNOW and WiFi, with CRSF and MAVLink detected automatically. For ArduPilot the tracker can join the backpack's own WiFi and keep tracking while your ground station talks to the backpack directly: **only the tracker is configured** (experimental). → [ELRS Backpack Setup](ELRS-Backpack-Setup)
 3. **Smooth tracking**: the aircraft's position is predicted between telemetry packets. → [Tracking and Prediction](Tracking-and-Prediction)
 
 ## Quick start
@@ -13,6 +13,8 @@ This fork adds a **web-configurable ESP32 version** of [ZS6BUJ's AntTracker](htt
 3. *Settings → Telemetry input*: enter your **ELRS binding phrase**, then click *Save & reboot*
 4. Place the aircraft next to the tracker with its nose pointing the same way as the antenna at rest, wait for a GPS fix, then press the **Set button** (or *Actions → Set Home*)
 5. Fly
+
+For ArduPilot with your ground station connected to the backpack as usual, also tick *Settings → Join ELRS backpack WiFi → Join the backpack's own WiFi*. See [ELRS Backpack Setup](ELRS-Backpack-Setup).
 
 ## Pages
 - [Installation and Flashing](Installation-and-Flashing)

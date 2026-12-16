@@ -4,7 +4,8 @@ Join the WiFi **AAT-Tracker** (open, no password). Then open **http://10.0.0.2**
 
 ## Status
 Updates twice per second.
-- **Link:** input medium, protocol seen (CRSF / MAVLink / …), packet counters for ESPNOW and UDP, backpack IP, GCS relay counters, WiFi channel and number of clients.
+- **Link:** input medium, protocol seen (CRSF / MAVLink / …) and where it came from (ESPNOW, WiFi UDP or *WiFi decoded*), packet counters, backpack IP, GCS relay counters, WiFi channel and number of clients.
+  In join-backpack mode also: **Backpack WiFi** (searching / connected, network name, tracker address, signal) and **GCS decode** (keys captured, packets decoded, and warnings such as *reconnect its WiFi* or *wrong password?*).
 - **Tracking:** home set or not, distance, **raw** azimuth/elevation from the last packet, **predicted** azimuth/elevation actually sent to the servos, estimated velocity, age of the last fix, servo angles. The compass dial shows raw (blue) and predicted (green) bearings. The dashed line is the antenna's rest direction.
 - **Aircraft:** GPS, satellites, position, altitude above home, heading, speed, climb, battery, armed state, RSSI/LQ.
 

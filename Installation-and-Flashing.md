@@ -11,6 +11,8 @@ You can also use the [Espressif web flasher](https://espressif.github.io/esptool
 
 **ESP32-S2 Mini:** to enter download mode, hold **0**, tap **RST**, then release **0**. Tap **RST** again after flashing.
 
+> The `v3.0.0-web` binaries don't include the newer **join-backpack-WiFi** mode. Use Option B for it.
+
 ## Option B - build from source (PlatformIO)
 ```
 git clone -b web-config https://github.com/MehmetAkifTSKRN/AntTracker.git

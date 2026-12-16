@@ -22,6 +22,18 @@ All settings are stored in the ESP32's flash (NVS) and edited in the [Web Interf
 
 \* Bluetooth/BLE only in the `esp32-devkit-v1-bt` build.
 
+## Join ELRS backpack WiFi
+For the [tracker-only ArduPilot setup](ELRS-Backpack-Setup#ardupilot-tracker-only-setup-recommended).
+| Setting | Default | | Notes |
+|---|---|---|---|
+| Join the backpack's own WiFi | off | R | Needs input medium *ELRS Backpack* (or *WiFi UDP*). The tracker's own WiFi moves to 10.0.1.2 |
+| Backpack WiFi name | (empty) | R | Empty = find "ExpressLRS TX Backpack …" automatically |
+| Backpack WiFi password | expresslrs | R | Backpack default |
+| Keep tracking while a GCS is connected | on | R | Passive decode of backpack → ground station packets |
+| Tracker address on backpack WiFi | 10.0.0.250 | R | Empty = DHCP |
+
+Can't be combined with *GCS relay* or *Also join another WiFi*.
+
 ## Home & heading
 | Setting | Default | | Notes |
 |---|---|---|---|
@@ -64,7 +76,7 @@ See [Tracking and Prediction](Tracking-and-Prediction).
 ## WiFi
 | Setting | Default | | Notes |
 |---|---|---|---|
-| WiFi name | AAT-Tracker | R | The tracker is always at **10.0.0.2** |
+| WiFi name | AAT-Tracker | R | The tracker is at **10.0.0.2** (10.0.1.2 in join-backpack mode) |
 | Password | (empty = open) | R | 8+ characters if you set one |
 | Channel | 1 | R | Keep 1 for ESPNOW with the backpack |
 | Also join another WiFi (STA) | off | R | The tracker's WiFi then follows that network's channel, and ESPNOW may stop working |
