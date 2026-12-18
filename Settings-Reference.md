@@ -56,7 +56,7 @@ Can't be combined with *GCS relay* or *Also join another WiFi*.
 | PWM at 0° / max (az, el) | 500 / 2400 µs | L | Calibrate with the jog sliders |
 | Azimuth mid-front | 90 | L | Servo angle that points straight ahead |
 | Elevation at start | 0 | L | |
-| Servo speed limit | 0 | L | 0 = fastest (MobaTools boards only) |
+| Servo speed limit | 100 | L | 100 = as in the original firmware, 0 = no limit (MobaTools boards only) |
 | Motor test at boot | on | L | |
 | Stepper steps/rev, speed, accel | 3200 / 1000 / 2000 | R/L | Stepper builds only |
 
