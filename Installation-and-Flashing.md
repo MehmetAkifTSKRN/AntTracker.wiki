@@ -4,14 +4,14 @@
 Download the `*-factory.bin` for your board from the [Releases](https://github.com/MehmetAkifTSKRN/AntTracker/releases) page and flash it at address **0x0**:
 
 ```
-esptool.py --chip esp32   write_flash 0x0 aat-web-v3.0.0-esp32-factory.bin
-esptool.py --chip esp32s2 write_flash 0x0 aat-web-v3.0.0-esp32s2-mini-factory.bin
+esptool.py --chip esp32   write_flash 0x0 aat-web-v3.1.0-esp32-factory.bin
+esptool.py --chip esp32s2 write_flash 0x0 aat-web-v3.1.0-esp32s2-mini-factory.bin
 ```
 You can also use the [Espressif web flasher](https://espressif.github.io/esptool-js/) (offset `0x0`).
 
 **ESP32-S2 Mini:** to enter download mode, hold **0**, tap **RST**, then release **0**. Tap **RST** again after flashing.
 
-> The `v3.0.0-web` binaries don't include the newer **join-backpack-WiFi** mode. Use Option B for it.
+> The join-backpack-WiFi mode needs `v3.1.0-web` or newer. Boards already running v3.x can update over WiFi with the `*-ota.bin` (web UI > Firmware); settings are kept.
 
 ## Option B - build from source (PlatformIO)
 ```
